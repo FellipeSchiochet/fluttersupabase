@@ -5,8 +5,6 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder(
-    color: Color.fromARGB(255, 255, 0, 0,)
-    );
+    return const Placeholder();
   }
 }
